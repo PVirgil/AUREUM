@@ -15,7 +15,7 @@ client = Groq(api_key=GROQ_API_KEY)
 
 # Core LLM Handler
 
-def call_aureum(prompt: str, model="llama-3.1-8b-instant") -> str:
+def call_aureum(prompt: str, model="llama-3.3-70b-versatile") -> str:
     try:
         response = client.chat.completions.create(
             model=model,
